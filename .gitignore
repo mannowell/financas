@@ -1,0 +1,38 @@
+# Node
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Expo
+.expo/
+.expo-shared/
+
+# Android / Capacitor
+android/.gradle/
+android/app/build/
+android/build/
+android/app/release/
+*.apk
+*.aab
+
+# Segredos — NUNCA commitar
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
