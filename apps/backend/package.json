@@ -1,7 +1,7 @@
 {
   "name": "financas-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "API REST de finanças pessoais (Express + Sequelize + SQLite) — congelada, ver README raiz",
   "main": "models.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -9,7 +9,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^4.18.2",
